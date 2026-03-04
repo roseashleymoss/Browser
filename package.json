@@ -1,0 +1,27 @@
+{
+  "name": "walnut-zero-receipt-bot",
+  "version": "1.0.0",
+  "description": "Scheduled automation to detect $0 receipts in Walnut EMR and send AI-drafted alert emails",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "run:once": "ts-node -e \"require('./src/index').runOnce()\"",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.37.0",
+    "@browserbasehq/sdk": "^2.3.2",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.14",
+    "playwright-core": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^6.4.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
